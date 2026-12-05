@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="175dp"
+    android:orientation="vertical"
+    android:gravity="center_vertical"
+    android:padding="20dp"
+    android:background="#6539E8">
+
+    <ImageView
+        android:id="@+id/ivHeaderProfile"
+        android:layout_width="55dp"
+        android:layout_height="55dp"
+        android:src="@drawable/ic_person"
+        android:padding="5dp"
+        android:background="@drawable/bg_profile_circle"
+        android:scaleType="centerCrop"
+        android:contentDescription="User profile"/>
+
+    <TextView
+        android:id="@+id/tvUserName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Location Tracker"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"/>
+
+    <TextView
+        android:id="@+id/tvUserEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="user@gmail.com"
+        android:textSize="12sp"
+        android:textColor="#E5DCFF"/>
+
+</LinearLayout>

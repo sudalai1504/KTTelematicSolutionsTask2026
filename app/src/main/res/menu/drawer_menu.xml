@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/menu_home"
+            android:title="Home"
+            android:icon="@android:drawable/ic_menu_view"/>
+
+        <item
+            android:id="@+id/menu_map"
+            android:title="Map"
+            android:icon="@android:drawable/ic_menu_mapmode"/>
+
+        <item
+            android:id="@+id/menu_playback"
+            android:title="Playback"
+            android:icon="@android:drawable/ic_media_play"/>
+
+        <item
+            android:id="@+id/menu_profile"
+            android:title="Profile"
+            android:icon="@android:drawable/ic_menu_myplaces"/>
+
+    </group>
+
+    <item android:title="Account">
+
+        <menu>
+
+            <item
+                android:id="@+id/menu_switch_user"
+                android:title="Switch User"
+                android:icon="@android:drawable/ic_menu_manage"/>
+
+            <item
+                android:id="@+id/menu_logout"
+                android:title="Logout"
+                android:icon="@android:drawable/ic_lock_power_off"/>
+
+        </menu>
+
+    </item>
+
+</menu>
