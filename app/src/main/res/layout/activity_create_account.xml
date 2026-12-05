@@ -43,8 +43,6 @@
             android:text="Sign up to start tracking"
             android:textColor="#444444"
             android:textSize="14sp" />
-
-        <!-- Full Name -->
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/tilName"
             style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
@@ -70,7 +68,7 @@
                 android:maxLines="1" />
         </com.google.android.material.textfield.TextInputLayout>
 
-        <!-- Email -->
+
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/tilEmail"
             style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
@@ -96,7 +94,7 @@
                 android:maxLines="1" />
         </com.google.android.material.textfield.TextInputLayout>
 
-        <!-- Password -->
+
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/tilPassword"
             style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
@@ -123,7 +121,7 @@
                 android:maxLines="1" />
         </com.google.android.material.textfield.TextInputLayout>
 
-        <!-- Confirm Password -->
+
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/tilConfirm"
             style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
@@ -149,7 +147,7 @@
                 android:maxLines="1" />
         </com.google.android.material.textfield.TextInputLayout>
 
-        <!-- Pushes button + footer to the bottom -->
+
         <Space
             android:layout_width="match_parent"
             android:layout_height="0dp"

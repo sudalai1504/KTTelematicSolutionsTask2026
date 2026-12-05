@@ -18,7 +18,7 @@
         android:paddingTop="56dp"
         android:paddingBottom="24dp">
 
-        <!-- Logo -->
+
         <ImageView
             android:layout_width="48dp"
             android:layout_height="48dp"
@@ -42,7 +42,6 @@
             android:textColor="@color/login_subtitle"
             android:textSize="14sp" />
 
-        <!-- Email -->
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/tilEmail"
             style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
@@ -70,7 +69,7 @@
                 android:maxLines="1" />
         </com.google.android.material.textfield.TextInputLayout>
 
-        <!-- Password -->
+
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/tilPassword"
             style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
@@ -101,7 +100,7 @@
 
 
 
-        <!-- Login button -->
+
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnLogin"
             android:layout_width="match_parent"
@@ -114,7 +113,7 @@
             app:backgroundTint="@color/login_primary"
             app:cornerRadius="14dp" />
 
-        <!-- Google button -->
+
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnGoogle"
             style="@style/Widget.MaterialComponents.Button.OutlinedButton"
@@ -134,7 +133,7 @@
             app:iconTint="@null"
             app:strokeColor="@color/login_stroke" />
 
-        <!-- Divider -->
+
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -162,7 +161,7 @@
                 android:background="@color/login_stroke" />
         </LinearLayout>
 
-        <!-- Sign up -->
+
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

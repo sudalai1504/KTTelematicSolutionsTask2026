@@ -48,12 +48,12 @@ dependencies {
     implementation(libs.googleid)
     implementation(libs.material)
     
-    // Room
+
     implementation(libs.androidx.room.runtime)
     implementation(libs.androidx.room.ktx)
     ksp(libs.androidx.room.compiler)
 
-    // Location & Maps & Auth
+
     implementation(libs.play.services.location)
     implementation(libs.play.services.maps)
     implementation(libs.play.services.auth)
